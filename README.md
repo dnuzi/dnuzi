@@ -128,13 +128,13 @@ I'm **Danu'Zz**, a student developer from **Sri Lanka** who loves turning ideas 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=dnuzi&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&border_radius=18&title_color=00F7FF&icon_color=A78BFA&text_color=c9d1d9&bg_color=0d1117&border_color=21262d" alt="GitHub stats"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=dnuzi&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&border_radius=18&title_color=00F7FF&icon_color=A78BFA&text_color=c9d1d9&bg_color=0d1117&border_color=21262d" alt="GitHub stats"/>
 <img width="49%" src="https://streak-stats.demolab.com/?user=dnuzi&border_radius=18&border=21262d&ring=00F7FF&fire=FF4D9D&currStreakLabel=00F7FF&background=0d1117&stroke=21262d&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak"/>
 
 <br/><br/>
 
-<img width="45%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=dnuzi&include_all_commits=true&count_private=true&layout=compact&langs_count=10&border_radius=18&title_color=00F7FF&text_color=c9d1d9&bg_color=0d1117&border_color=21262d" alt="Top languages"/>
-<img width="53%" src="https://github-readme-activity-graph.vercel.app/graph?username=dnuzi&theme=react-dark&hide_border=true&area=true&color=00F7FF&line=A78BFA&point=ffffff&bg_color=0d1117&custom_title=Contribution%20Activity&radius=8" alt="Contribution activity graph"/>
+<img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dnuzi&include_all_commits=true&count_private=true&layout=compact&langs_count=10&border_radius=18&title_color=00F7FF&text_color=c9d1d9&bg_color=0d1117&border_color=21262d" alt="Top languages"/>
+<img width="53%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dnuzi&theme=react-dark&hide_border=true&area=true&color=00F7FF&line=A78BFA&point=ffffff&bg_color=0d1117&custom_title=Contribution%20Activity&radius=8" alt="Contribution activity graph"/>
 
 <br/><br/>
 
